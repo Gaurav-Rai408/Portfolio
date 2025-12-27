@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gaurav Rai Portfolio">
+    <title>Portfolio — Gaurav Rai</title>
+    <link rel="stylesheet" href="/css/Portfolio.css">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <div class="profile-inline">
+            <!-- <div class="avatar"></div> -->
+            <div>
+                <h1 class="heading">Gaurav Rai</h1>
+                <h4 class="heading">Software Developer</h4>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="mailto:gauravrai408@gmail.com">Email</a></li>
+                    <li><a href="https://github.com/Gaurav-Rai408" target="_blank">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/gauravrai408/" target="_blank">LinkedIn</a></li>
+                    <li>
+                        <a href="/html/Media/Gaurav_Rai_Resume.pdf" download>
+                            Resume
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <label class="theme-toggle">
+                <input type="checkbox" id="themeSwitch">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="section-container">
+
+        <!-- LEFT -->
+        <aside class="article">
+            <h3>About</h3>
+            <p>
+                Motivated software developer with strong fundamentals in Java,
+                SQL, and front-end technologies. Passionate about learning and building.
+            </p>
+
+            <h4>Contact</h4>
+            <p>Thane, India · gauravrai408@gmail.com · +91 816918382</p>
+
+            <h4>Top Skills</h4><br>
+            <div class="skill-list">
+                <span class="tag">Java</span>
+                <span class="tag">SQL</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+
+            <!-- <div style="margin-top:18px">
+                <a href="assets/Gaurav_Rai_Resume.pdf" download class="tag">
+                    Download Resume
+                </a>
+            </div> -->
+        </aside>
+
+        <!-- RIGHT -->
+        <section>
+
+            <article class="article">
+                <h3>Education</h3>
+                <table>
+                    <tr>
+                        <th>Institute</th>
+                        <th>Course</th>
+                        <th>Year</th>
+                        <th>%</th>
+                    </tr>
+                    <tr>
+                        <td>SPD College, Thane</td>
+                        <td>B.Sc CS</td>
+                        <td>2025</td>
+                        <td>76.53</td>
+                    </tr>
+                    <tr>
+                        <td>SPD College, Thane</td>
+                        <td>HSC</td>
+                        <td>2022</td>
+                        <td>60.33</td>
+                    </tr>
+                    <tr>
+                        <td>St. Mary High School</td>
+                        <td>SSC</td>
+                        <td>2020</td>
+                        <td>85.80</td>
+                    </tr>
+                </table>
+            </article>
+
+            <article class="article">
+                <h3>Projects</h3>
+                <ul class="project-list">
+                    <li>
+                        <strong>Portfolio Website</strong> — HTML, CSS, JavaScript
+                        <div class="project-links">
+                            <a href="https://github.com/Gaurav-Rai408" target="_blank" class="tag">Repo</a>
+                        </div>
+                    </li>
+                    <li>
+                        <strong>Todo App</strong> — CRUD with localStorage
+                        <div class="project-links">
+                            <a href="https://github.com/Gaurav-Rai408" target="_blank" class="tag">Repo</a>
+                        </div>
+                    </li>
+                </ul>
+            </article>
+
+            <article class="article">
+                <h3>Other Skills & Tools</h3>
+                <ul class="tools-list">
+                    <li><span class="tag">Git</span></li>&nbsp;
+                    <li><span class="tag">React (Basics)</span></li>
+                </ul>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        © <span id="year"></span> Gaurav Rai
+    </footer>
+</div>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("themeSwitch").addEventListener("change", function () {
+        document.body.classList.toggle("light");
+    });
+</script>
+</body>
+</html>
